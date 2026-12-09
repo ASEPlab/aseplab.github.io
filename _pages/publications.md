@@ -14,7 +14,7 @@ permalink: /publications/
 [**ORCID**](https://orcid.org/0000-0002-2791-3788)
 
 
-1. Park, J.W., Li, D., Condarcure, M., Lepard, A., Owczarczyk, Z., Chirban, L., Miscall. J., Tan, E., Lee., K.B., Lee., J.W., & Choi, H.* (2026). Chemical-free lithium separation using machine-learning guided multi-column zwitterionic chromatography, *Journal of Cleaner Production*, 570, 148653 
+1. Park, J.W., Li, D., Condarcure, M., Lepard, A., Owczarczyk, Z., Chirban, L., Miscall. J., Tan, E., Lee., K.B., Lee., J.W., & **Choi, H.** (2026). Chemical-free lithium separation using machine-learning guided multi-column zwitterionic chromatography, *Journal of Cleaner Production*, 570, 148653 
 [DOI](https://doi.org/10.1016/j.jclepro.2026.148653)
 2. Lee, M., Liang, Y., Cutherbertson, A. A., Mohamed, S. Y., Puente-Urbina, A., Michener, W. E., Miscall, J., Lincoln, C., Lahive, C. W., DesVeaux, J. S., Fastow, E. J., Winey, K. I., **Choi, H.**, Knott, B. C., Banakis, N., Allen, R. D. A., Beckham, G. T., Knauer, K. M. (2026). Extraction, purification, and reuse of dyes from coloured polyester textiles. *Nature Sustainability* 9, 96–107. [DOI](https://doi.org/10.1038/s41893-025-01686-7)
 3. Alherech, M., Beckham, G. T., & **Choi, H.*** (2025). Implementation and evaluation of multi-dual mode counter-current chromatography in the CUP Modeler software. *Journal of Chromatography A*, 466265. [DOI](https://doi.org/10.1016/j.chroma.2025.466265)
